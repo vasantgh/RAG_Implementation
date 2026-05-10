@@ -1,0 +1,1 @@
+# RAG refers to Retrieval-Augmented Generation, a technique in natural language processing that combines retrieval of relevant information with generation of text. It is often used in tasks like question answering, where the model retrieves relevant documents or passages and then generates a response based on that information. 
